@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What does this system use for the primary language model?",
+    "ground_truth": "The system uses Groq as the primary LLM provider, with automatic fallback to OpenAI if Groq fails."
+  },
+  {
+    "question": "What vector database does this project use?",
+    "ground_truth": "The project uses Qdrant as the vector database, which can run locally embedded or via Qdrant Cloud."
+  },
+  {
+    "question": "How does the system decide whether to search the web?",
+    "ground_truth": "A sufficiency-check node evaluates whether the retrieved local context is enough to answer the question; if not, it falls back to a live web search via Tavily."
+  }
+]

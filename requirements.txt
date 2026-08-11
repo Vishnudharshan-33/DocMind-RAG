@@ -1,0 +1,51 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+python-dotenv==1.0.1
+
+# LLM providers
+groq==0.15.0
+openai==1.59.6
+
+# Orchestration
+langgraph==0.2.62
+langchain==0.3.14
+langchain-core==0.3.29
+langchain-community==0.3.14
+
+# Embeddings + retrieval
+sentence-transformers==3.3.1
+qdrant-client==1.12.2
+rank-bm25==0.2.2
+
+# Reranking / web search (free tier APIs)
+cohere==5.13.4
+tavily-python==0.5.0
+
+# Ingestion
+pypdf==5.1.0
+beautifulsoup4==4.12.3
+requests==2.32.3
+trafilatura==2.0.0
+
+# Chunking
+tiktoken==0.8.0
+
+# Eval
+ragas==0.2.10
+datasets==3.2.0
+
+# Observability
+langsmith==0.2.11
+
+# MCP server exposure
+mcp==1.2.0
+
+# Frontend
+streamlit==1.41.1
+
+# Utils
+tenacity==9.0.0
+loguru==0.7.3
